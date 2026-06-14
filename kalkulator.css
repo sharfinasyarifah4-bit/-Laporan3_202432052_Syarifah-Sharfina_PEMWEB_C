@@ -1,0 +1,37 @@
+.error{
+    color:red;
+    margin-top:15px;
+    display:none;
+}
+
+.hasil{
+    margin-top:20px;
+    display:none;
+    padding:15px;
+    border-radius:10px;
+}
+
+.grade-A{
+    background:green;
+    color:white;
+}
+
+.grade-B{
+    background:blue;
+    color:white;
+}
+
+.grade-C{
+    background:orange;
+    color:white;
+}
+
+.grade-D{
+    background:brown;
+    color:white;
+}
+
+.grade-E{
+    background:red;
+    color:white;
+}
